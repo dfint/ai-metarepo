@@ -15,8 +15,6 @@ min_version = "2026.12.3"
 "repos/df-translation-toolkit" = { url = "https://github.com/dfint/df-translation-toolkit.git" }
 "repos/dfint64_patch" = { url = "https://github.com/dfint/dfint64_patch.git" }
 "repos/pypi-index" = { url = "https://github.com/dfint/pypi-index.git" }
-"repos/search_offsets" = { url = "https://github.com/dfint/search_offsets.git" }
-"repos/csv-bisect-gui" = { url = "https://github.com/dfint/csv-bisect-gui.git" }
 
 [tasks.clone]
 description = "Clone missing dfint repositories into repos/"
