@@ -1,0 +1,23 @@
+min_version = "2026.12.3"
+
+[bootstrap.repos]
+"repos/.github" = { url = "https://github.com/dfint/.github.git" }
+"repos/dfint.github.io" = { url = "https://github.com/dfint/dfint.github.io.git" }
+"repos/installer" = { url = "https://github.com/dfint/installer.git" }
+"repos/package-build" = { url = "https://github.com/dfint/package-build.git" }
+"repos/df-steam-hook-rs" = { url = "https://github.com/dfint/df-steam-hook-rs.git" }
+"repos/update-data" = { url = "https://github.com/dfint/update-data.git" }
+"repos/autobuild" = { url = "https://github.com/dfint/autobuild.git" }
+"repos/translations-backup" = { url = "https://github.com/dfint/translations-backup.git" }
+"repos/df-translation-library" = { url = "https://github.com/dfint/df-translation-library.git" }
+"repos/alternative-encodings" = { url = "https://github.com/dfint/alternative-encodings.git" }
+"repos/df-font-generator" = { url = "https://github.com/dfint/df-font-generator.git" }
+"repos/df-translation-toolkit" = { url = "https://github.com/dfint/df-translation-toolkit.git" }
+"repos/dfint64_patch" = { url = "https://github.com/dfint/dfint64_patch.git" }
+"repos/pypi-index" = { url = "https://github.com/dfint/pypi-index.git" }
+"repos/search_offsets" = { url = "https://github.com/dfint/search_offsets.git" }
+"repos/csv-bisect-gui" = { url = "https://github.com/dfint/csv-bisect-gui.git" }
+
+[tasks.clone]
+description = "Clone missing dfint repositories into repos/"
+run = "mise bootstrap repos apply --yes --skip-dirty"
