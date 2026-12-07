@@ -9,3 +9,12 @@
   contributor or agent instructions.
 - Make changes and run the documented checks from the owning repository.
   For cross-repository work, verify each affected project and report the results.
+
+## Local game installations
+
+- Read `game-installations.local.toml` for local game directories. Each
+  `[[installation]]` has a `channel` and an absolute `path`. Fixed builds may
+  also have `platform` and `version`. Keep this machine-specific file ignored.
+- A Steam directory can change platform or version. Determine both from the
+  installed executable before testing. If using a `.bak`, also verify that its
+  build matches the installed game.
