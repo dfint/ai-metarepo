@@ -2,9 +2,11 @@
 
 - Use the [repository map](README.md#repository-map) to identify the project
   that owns the requested change.
-- Run `mise run clone` from the workspace root if a required checkout is missing.
-  Run `mise -E extras run clone` to clone optional repositories only when the
-  user explicitly requests cloning them.
+- If a checkout is missing, clone only the repositories needed for the current
+  task when possible. Use the URL and destination from `mise.toml` or
+  `mise.extras.toml` and run `git clone <url> <destination>` from the workspace
+  root. Use `mise run clone` when the task requires the full default set.
+  Clone optional repositories only when the user explicitly requests them.
 - When working in a cloned repository under `repos/`, read its `AGENTS.md`
   and any applicable nested `AGENTS.md` before starting. Before editing,
   also read its README and applicable contributor instructions.
