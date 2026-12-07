@@ -13,6 +13,10 @@ to invoke `/repo-status` separately:
 python3 .agents/skills/repo-status/scripts/repo_status.py
 ```
 
+The `Pushed?` column compares the current commit with the configured upstream
+tracking branch. It uses local Git refs without fetching; if no upstream is
+configured, report `Unknown (no upstream)`.
+
 Include the complete command output, including the Markdown table, directly in
 the response to the user's original request. Do not merely mention that the
 command ran or that the table is available, and do not add headings,
