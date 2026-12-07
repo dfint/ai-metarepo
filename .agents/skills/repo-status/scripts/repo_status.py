@@ -1,0 +1,46 @@
+#!/usr/bin/env python3
+
+import subprocess
+import sys
+from pathlib import Path
+
+
+def git(repo: Path, *args: str) -> str:
+    result = subprocess.run(
+        ["git", "-C", str(repo), *args],
+        capture_output=True,
+        text=True,
+    )
+    return result.stdout.strip()
+
+
+def main() -> int:
+    project_root = Path(__file__).resolve().parents[4]
+    repos_root = project_root / "repos"
+
+    repos = sorted(
+        (
+            path
+            for path in repos_root.iterdir()
+            if path.is_dir() and (path / ".git").exists()
+        ),
+        key=lambda path: path.name,
+    ) if repos_root.is_dir() else []
+
+    print("| Repository | Current branch | Uncommitted changes |")
+    print("|---|---|---|")
+
+    for repo in repos:
+        branch = git(repo, "branch", "--show-current")
+        if not branch:
+            branch = f"(detached) {git(repo, 'rev-parse', '--short', 'HEAD')}"
+
+        changes = git(repo, "status", "--porcelain=v1")
+        status = "🟠 Yes" if changes else "🟢 No"
+        print(f"| `{repo.name}` | `{branch}` | {status} |")
+
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
