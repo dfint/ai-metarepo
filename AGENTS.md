@@ -13,6 +13,14 @@
 - Make changes and run the documented checks from the owning repository.
   For cross-repository work, verify each affected project and report the results.
 
+## Translation backups and generated files
+
+- Do not edit translation files in `repos/translations-backup`. The next sync
+  from Transifex will overwrite manual edits.
+- Do not manually edit generated files in automated repositories such as
+  `repos/autobuild` and `repos/update-data`. You may save or commit the output
+  after regenerating it with the scripts from the repository that owns it.
+
 ## Local game installations
 
 - Read `game-installations.local.toml` for local game directories. Each
