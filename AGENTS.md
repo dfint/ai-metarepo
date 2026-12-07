@@ -5,8 +5,9 @@
 - Run `mise run clone` from the workspace root if a required checkout is missing.
   Run `mise -E extras run clone` to clone optional repositories only when the
   user explicitly requests cloning them.
-- Before editing a project under `repos/`, read its README and any applicable
-  contributor or agent instructions.
+- When working in a cloned repository under `repos/`, read its `AGENTS.md`
+  and any applicable nested `AGENTS.md` before starting. Before editing,
+  also read its README and applicable contributor instructions.
 - Make changes and run the documented checks from the owning repository.
   For cross-repository work, verify each affected project and report the results.
 
