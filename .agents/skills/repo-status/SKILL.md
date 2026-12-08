@@ -13,9 +13,11 @@ to invoke `/repo-status` separately:
 python3 .agents/skills/repo-status/scripts/repo_status.py
 ```
 
-The `Pushed?` column compares the current commit with the configured upstream
-tracking branch. It uses local Git refs without fetching; if no upstream is
-configured, report `Unknown (no upstream)`.
+The `Pushed?` column reports commits in the current branch that are missing
+from its configured upstream tracking branch. The `Remote ahead?` column
+reports commits in the upstream tracking branch that are missing from the
+current branch. Both columns use local Git refs without fetching; if no
+upstream is configured, report `Unknown (no upstream)`.
 
 Include the complete command output, including the Markdown table, directly in
 the response to the user's original request. Do not merely mention that the

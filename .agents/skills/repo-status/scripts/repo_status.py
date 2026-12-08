@@ -27,8 +27,8 @@ def main() -> int:
         key=lambda path: path.name,
     ) if repos_root.is_dir() else []
 
-    print("| Repository | Current branch | Uncommitted changes | Pushed? |")
-    print("|---|---|---|---|")
+    print("| Repository | Current branch | Uncommitted changes | Pushed? | Remote ahead? |")
+    print("|---|---|---|---|---|")
 
     for repo in repos:
         branch = git(repo, "branch", "--show-current")
@@ -47,10 +47,13 @@ def main() -> int:
         if upstream:
             unpushed = git(repo, "rev-list", "--count", f"{upstream}..HEAD")
             pushed = "🟢 Yes" if unpushed == "0" else f"🟠 No ({unpushed} commits)"
+            incoming = git(repo, "rev-list", "--count", f"HEAD..{upstream}")
+            remote_ahead = "🟢 No" if incoming == "0" else f"🟠 Yes ({incoming} commits)"
         else:
             pushed = "⚪ Unknown (no upstream)"
+            remote_ahead = "⚪ Unknown (no upstream)"
 
-        print(f"| `{repo.name}` | `{branch}` | {status} | {pushed} |")
+        print(f"| `{repo.name}` | `{branch}` | {status} | {pushed} | {remote_ahead} |")
 
     return 0
 
