@@ -10,6 +10,11 @@
 - When working in a cloned repository under `repos/`, read its `AGENTS.md`
   and any applicable nested `AGENTS.md` before starting. Before editing,
   also read its README and applicable contributor instructions.
+- If a repository under `repos/` is on a branch other than its main branch
+  (`main` or `master`), ask the user before making changes whether to switch
+  to the main branch and update it or commit on the current branch. If the user
+  asks for a new branch, ask whether to create it from the updated main branch
+  or from the current branch.
 - Make changes and run the documented checks from the owning repository.
   For cross-repository work, verify each affected project and report the results.
 
