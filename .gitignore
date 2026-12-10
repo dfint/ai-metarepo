@@ -1,2 +1,4 @@
 /repos/
 /game-installations.local.toml
+__pycache__/
+*.pyc
