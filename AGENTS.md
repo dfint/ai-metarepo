@@ -17,6 +17,8 @@
   or from the current branch.
 - Make changes and run the documented checks from the owning repository.
   For cross-repository work, verify each affected project and report the results.
+- When adding or updating repositories in the metarepo, keep `README.md`,
+  `mise.toml` / `mise.extras.toml`, and `ai-metarepo.code-workspace` in sync.
 
 ## Translation backups and generated files
 
