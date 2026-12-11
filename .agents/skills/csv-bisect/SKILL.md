@@ -36,8 +36,7 @@ Pass `--state <path>` if running multiple independent bisections.
 
 1. Confirm the issue reproduces with the full dictionary and disappears with an unpatched executable (`restore_executable`).
 2. Run `start <input.csv> <output.csv>` (for example `/tmp/bisect.csv`).
-3. On each step, restore the executable and patch it with `<output.csv>`:
-   - `df_translation_cli restore_executable --source "<exe>"`
+3. On each step, patch the executable with `<output.csv>` (in-place `patch_executable` reads original bytes from the existing `.bak` automatically, so `restore_executable` is not needed between steps):
    - `df_translation_cli patch_executable --source "<exe>" --dictionary <output.csv>`
 4. Ask the user to test in-game and run `good` or `bad`.
 5. If a single-row confirmation returns `good` (or `saw_bad` never triggers), suspect a multi-row interaction or non-reproducible trigger and use `undo` to inspect earlier ranges.
