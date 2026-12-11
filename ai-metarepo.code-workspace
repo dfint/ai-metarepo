@@ -1,0 +1,85 @@
+{
+  "folders": [
+    {
+      "name": "ai-metarepo (root)",
+      "path": "."
+    },
+    {
+      "name": "installer",
+      "path": "repos/installer"
+    },
+    {
+      "name": "package-build",
+      "path": "repos/package-build"
+    },
+    {
+      "name": "df-steam-hook-rs",
+      "path": "repos/df-steam-hook-rs"
+    },
+    {
+      "name": "dfint64_patch",
+      "path": "repos/dfint64_patch"
+    },
+    {
+      "name": "df-translation-toolkit",
+      "path": "repos/df-translation-toolkit"
+    },
+    {
+      "name": "df-translation-library",
+      "path": "repos/df-translation-library"
+    },
+    {
+      "name": "df-font-generator",
+      "path": "repos/df-font-generator"
+    },
+    {
+      "name": "alternative-encodings",
+      "path": "repos/alternative-encodings"
+    },
+    {
+      "name": "stringdumps",
+      "path": "repos/stringdumps"
+    },
+    {
+      "name": "update-data",
+      "path": "repos/update-data"
+    },
+    {
+      "name": "autobuild",
+      "path": "repos/autobuild"
+    },
+    {
+      "name": "translations-backup",
+      "path": "repos/translations-backup"
+    },
+    {
+      "name": "dfint.github.io",
+      "path": "repos/dfint.github.io"
+    },
+    {
+      "name": "pypi-index",
+      "path": "repos/pypi-index"
+    },
+    {
+      "name": ".github",
+      "path": "repos/.github"
+    },
+    {
+      "name": "search_offsets",
+      "path": "repos/search_offsets"
+    },
+    {
+      "name": "csv-bisect-gui",
+      "path": "repos/csv-bisect-gui"
+    },
+    {
+      "name": "changetext-py",
+      "path": "repos/changetext-py"
+    },
+    {
+      "name": "interactive_notebooks",
+      "path": "repos/interactive_notebooks"
+    }
+  ],
+  "settings": {}
+}
