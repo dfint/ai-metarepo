@@ -51,4 +51,4 @@ Run `mise -E extras run clone` to include these repositories.
 | [search_offsets](https://github.com/dfint/search_offsets) | Searches executable files for binary patterns and their offsets. |
 | [csv-bisect-gui](https://github.com/dfint/csv-bisect-gui) | Helps isolate problematic strings in CSV translation dictionaries. |
 | [changetext-py](https://github.com/dfint/changetext-py) | Provides Python tools for improving Dwarf Fortress's Russian translation. |
-| [jupyter_notebooks](https://github.com/dfint/jupyter_notebooks) | Contains marimo notebooks for preparing translation files. |
+| [interactive_notebooks](https://github.com/dfint/interactive_notebooks) | Contains marimo notebooks for preparing translation files. |
