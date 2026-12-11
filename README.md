@@ -38,7 +38,7 @@ workspace instructions.
 | [alternative-encodings](https://github.com/dfint/alternative-encodings) | Provides custom character encodings for localization. |
 | [df-font-generator](https://github.com/dfint/df-font-generator) | Generates bitmap fonts for different character encodings. |
 | [df-translation-toolkit](https://github.com/dfint/df-translation-toolkit) | Converts Dwarf Fortress text between formats and prepares it for use in the game. |
-| [dfint64_patch](https://github.com/dfint/dfint64_patch) | Patches text in 64-bit Dwarf Fortress executables. |
+| [dfint64_patch](https://github.com/dfint/dfint64_patch) | Never finished and discontinued text patcher for 64-bit Dwarf Fortress executables. |
 | [stringdumps](https://github.com/dfint/stringdumps) | Stores dumps of strings extracted from the Dwarf Fortress executable. |
 | [pypi-index](https://github.com/dfint/pypi-index) | Hosts the organization's Python package index. |
 
