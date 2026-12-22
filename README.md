@@ -1,6 +1,6 @@
 # metarepo
 
-A shared workspace for contributors and coding agents working on the dfint
+A shared workspace for contributors and coding agents working on the
 Dwarf Fortress localization project.
 
 Inspired by the [Hexlet AI metarepository](https://github.com/hexlet-boilerplates/ai-metarepo).
