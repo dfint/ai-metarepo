@@ -1,4 +1,4 @@
-# ai-metarepo
+# metarepo
 
 A shared workspace for contributors and coding agents working on the dfint
 Dwarf Fortress localization project.
