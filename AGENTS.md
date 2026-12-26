@@ -42,17 +42,17 @@
 - Run local formatting, tests, linters, and builds first, then run local
   CodeRabbit review via the `code-review` skill before pushing or opening a PR.
   GitHub PR CodeRabbit reviews have a strict hourly rate limit and long
-  cooldown, so only push once local review reports no actionable `critical` or
-  `major` issues.
+  cooldown, so only push once local review reports no actionable `critical`,
+  `major`, or `minor` issues.
 - For branch review before pushing, run `coderabbit review --agent --fresh
   --base <main-branch> --committed --dir <repo>` (use `--uncommitted` for
   unstaged/staged local edits). Always pass `--fresh` after making fixes,
   run with sufficient timeout (600+ seconds), and wait for completion rather
   than interrupting on heartbeats.
-- Triage findings carefully: fix real `critical`/`major` defects, verify
-  `Question` items against the code rather than adding unnecessary complexity,
-  and cap local fix-and-re-review cycles at 1–2 passes once real defects are
-  resolved.
+- Triage findings carefully: fix real `critical`, `major`, and `minor` defects,
+  verify `Question` items against the code rather than adding unnecessary
+  complexity, and cap local fix-and-re-review cycles at 1–2 passes once real
+  defects are resolved.
 - When inspecting GitHub PR feedback, check both inline review comments and
   `Additional comments` in the review body. If the PR reviewer is rate-limited,
   batch all fixes, verify them with local tests and local `code-review`, and
